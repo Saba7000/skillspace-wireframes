@@ -22,7 +22,7 @@
     if (b.hasAttribute('data-menu')) {
       var m = document.getElementById('wf-menu'); m.hidden = !m.hidden; b.setAttribute('aria-expanded', !m.hidden); return;
     }
-    toast.textContent = 'ეს ღილაკი ვაიერფრეიმში არ მოქმედებს.';
+    toast.textContent = 'ეს ღილაკი ჯერ არ მოქმედებს.';
     clearTimeout(timer); timer = setTimeout(function () { toast.textContent = ''; }, 3000);
   });
 })();
